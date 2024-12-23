@@ -3,7 +3,7 @@ Is a functionality **inspired** by [WinAero](https://winaero.com/add-batch-file-
 
 She can help you for a faster creation of files with custom types.
 
-[Git page](https://github.com/MAT-services/MAT-tweakers/tree/main/tweaks/ECM)
+[_Git page_](https://github.com/MAT-services/MAT-tweakers/tree/main/tweaks/ECM)
 
 ***
 
